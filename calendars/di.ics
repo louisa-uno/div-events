@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:<p><b><i>Die DINOs sind unsere Gruppe für alle queeren Personen von 25 bis 32 Jahren.</i></b></p><p></p><p>tba</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+DTSTART:20261218T180000Z
+SUMMARY:DINOs: Save the Date
+UID:44ce1964-4095-430f-aab0-03260d5a80ce@44ce.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p><b><i>Die DINOs sind unsere Gruppe für alle queeren Personen von 25 bis 32 Jahren.</i></b><i><br/></i><br/><b>Treffpunkt:</b> Zwischen der U-Bahn-Station Theresienwiese und dem Infostand des Tollwood Winterfestivals.</p><p>Die Tage werden kürzer\, die Nächte heller und überall in München funkeln die Weihnachtslichter. Es duftet nach gebrannten Mandeln\, Zimt und winterlichen Leckereien. Höchste Zeit also\, gemeinsam über die Weihnachtsmärkte zu ziehen!</p><p>Wir starten gemeinsam auf dem Tollwood Winterfestival. Dort erwarten uns Kunsthandwerk\, kreative Geschenkideen und kulinarische Köstlichkeiten aus aller Welt. Anschließend geht es weiter zum Pink Christmas. Zwischen pinken Lichterketten\, Glühwein\, Musik und jeder Menge Weihnachtsglitzer können wir den Abend gemütlich ausklingen lassen.</p><p>Und wenn Du möchtest\, ziehen wir danach noch weiter zur CRUSH-Party ins diversity Café. Dort können wir uns nach dem winterlichen Bummel wieder aufwärmen und den Abend gemeinsam feiern.</p><p>Natürlich kannst Du auch jederzeit früher gehen oder Dich nur einem Teil der Tour anschließen.</p><p>Zieh Dich warm an und bring etwas Geld mit\, falls Du Dir etwas an den Ständen gönnen möchtest.</p>
+DTEND:20261212T190000Z
+DTSTART:20261212T160000Z
+SUMMARY:DINOs: Weihnachtsmarkt-Tour
+UID:d9712597-6208-4180-8d63-1521eee19c66@d971.org
+END:VEVENT
+END:VCALENDAR

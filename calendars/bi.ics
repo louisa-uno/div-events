@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:<p>Infos folgen...</p><p></p><p>Da am 24.12. Heiligabend ist\, treffen wir uns nicht wie immer am vierten Donnerstag des Monats\, sondern dritten Donnerstag: <b>am 17.12. :)</b></p>
+DTEND:20261217T220000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20261217T180000Z
+SUMMARY:bi.yourself Gruppentreffen
+UID:f46fea3c-7888-4895-8a3a-c73047f45bfd@f46f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Film ab! Wir laden dich diesen Donnerstag zu einem gemütlichen Filmabend ein. Wenn draußen das schlechte Wetter tobt\, kehrt im Jugendzentrum mit Dir und Deinen Freund*innen bei „Rattatouille“ Ruhe ein. Falls von den leckeren Gerichten im Film Dein Appetit zu groß wird kannst Du Dich an Pizzaschnecken und anderen Snacks sattessen. </p><p>Der Film wird auf Englisch mit deutschen Untertiteln gezeigt werden. Sollte das für Dich ein Problem sein\, sag bitte vorher über das Kontaktformular Bescheid\, damit wir eine Lösung finden können. </p><p>Wir freuen uns auf Dich!</p>
+DTEND:20261126T220000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20261126T180000Z
+SUMMARY:bi.yourself Filmabend
+UID:03be7e94-b8ce-4c68-91f9-59f1a52bd82d@03be.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Infos folgen!</p>
+DTEND:20270225T220000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270225T180000Z
+SUMMARY:bi.yourself Gruppentreffen
+UID:875f5139-b2c2-4724-b57d-a94128821cf7@875f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Infos folgen :)</p>
+DTEND:20270128T220000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270128T180000Z
+SUMMARY:bi.yourself Gruppentreffen
+UID:0d9a8058-6532-4dbb-bb1b-4e80a36f6597@0d9a.org
+END:VEVENT
+END:VCALENDAR
