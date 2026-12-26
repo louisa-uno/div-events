@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:<p>Mehr Informationen folgen</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity Café\, Blumenstraße 29\, 80331\, München
+DTSTART:20270219T180000Z
+SUMMARY:Wilma: Schlittschuhlaufen
+UID:a1ef86c9-d8af-41a2-a206-4b34adfb9fd1@a1ef.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Genaue Informationen folgen</p>
+DTEND:20261218T210000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20261218T180000Z
+SUMMARY:Wilma & Jungs Karaoke
+UID:6bab64ce-c3dd-4c20-a4cd-81b25a22ba56@6bab.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Genaue Informationen folgen</p>
+DTEND:20270107T210000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270107T180000Z
+SUMMARY:Wilma: Achtsamer Start ins neue Jahr
+UID:88aef9ad-ced4-48df-95ed-fab88876be67@88ae.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p></p><p>In der Weihnachtsbäckerei... gibt es dieses Jahr ein Zusammenkommen von den Julez von imma und Wilma von diversity! </p><p>Wir freuen uns\, uns mit unserem Schwesterverein imma auszutauschen und dabei noch was ganz leckeres rauszubekommen.</p><p>Gemeinsam backen wir vegane Plätzchen und alles was nicht vor Ort gegessen wird\, darf natürlich mitgenommen werden!</p><p>Wie immer gibts auch den offenen Spieleschrank und Getränke zu günstigen Juzpreisen.</p><p>Wilma und Julez (von imma) freut sich auf einen lecker-schmecker Abend mit dir!</p><p></p>
+DTEND:20261203T210000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20261203T180000Z
+SUMMARY:Wilma & Julez von imma backen Plätzchen
+UID:7ed522c1-1262-40dc-91fc-783f5d6edec5@7ed5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Es findet kein Wilma treffen statt. Du bist herzlich eingeladen am 16.01.2026 beim diversity Winterball dabei zu sein!</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+DTSTART:20270115T180000Z
+SUMMARY:Wilma Treffen entfällt
+UID:355d4474-4afb-4cb5-9e6e-a53bc8d79052@355d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Mehr Informationen folgen</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270204T180000Z
+SUMMARY:Wilma: Kennenlernabend
+UID:b978d057-1bdc-4f3f-a90a-f1950446bf11@b978.org
+END:VEVENT
+END:VCALENDAR
