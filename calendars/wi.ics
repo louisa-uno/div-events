@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:<p>Mehr Informationen folgen</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270204T180000Z
+SUMMARY:Wilma: Kennenlernabend
+UID:a7fc7a6a-7fc8-47be-9040-ac597280b3e6@a7fc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p></p><p>In der Weihnachtsbäckerei... gibt es dieses Jahr ein Zusammenkommen von den Julez von imma und Wilma von diversity! </p><p>Wir freuen uns\, uns mit unserem Schwesterverein imma auszutauschen und dabei noch was ganz leckeres rauszubekommen.</p><p>Gemeinsam backen wir vegane Plätzchen und alles was nicht vor Ort gegessen wird\, darf natürlich mitgenommen werden!</p><p>Wie immer gibts auch den offenen Spieleschrank und Getränke zu günstigen Juzpreisen.</p><p>Wilma und Julez (von imma) freut sich auf einen lecker-schmecker Abend mit dir!</p><p></p>
+DTEND:20261203T210000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20261203T180000Z
+SUMMARY:Wilma & Julez von imma backen Plätzchen
+UID:1bb7088a-30f3-42c7-b6d6-ace832d6cd23@1bb7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Es findet kein Wilma treffen statt. Du bist herzlich eingeladen am 16.01.2026 beim diversity Winterball dabei zu sein!</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+DTSTART:20270115T180000Z
+SUMMARY:Wilma Treffen entfällt
+UID:01fb6a14-d350-4e32-bcd6-4b8e9a17454e@01fb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Genaue Informationen folgen</p>
+DTEND:20270107T210000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270107T180000Z
+SUMMARY:Wilma: Achtsamer Start ins neue Jahr
+UID:ed7f5d96-4bd2-4c11-bd26-e69ac812235d@ed7f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Genaue Informationen folgen</p>
+DTEND:20261218T210000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20261218T180000Z
+SUMMARY:Wilma & Jungs Karaoke
+UID:d122734c-92be-47da-bb51-d9b9035b9e4a@d122.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Mehr Informationen folgen</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity Café\, Blumenstraße 29\, 80331\, München
+DTSTART:20270219T180000Z
+SUMMARY:Wilma: Schlittschuhlaufen
+UID:0f75dfd0-b15e-4c00-8ff4-6337537357cb@0f75.org
+END:VEVENT
+END:VCALENDAR

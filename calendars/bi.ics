@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:<p>Infos folgen!</p>
+DTEND:20270225T220000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270225T180000Z
+SUMMARY:bi.yourself Gruppentreffen
+UID:340262fd-1669-451a-9ae9-c9ecc4f5c3b4@3402.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Infos folgen...</p><p></p><p>Da am 24.12. Heiligabend ist\, treffen wir uns nicht wie immer am vierten Donnerstag des Monats\, sondern dritten Donnerstag: <b>am 17.12. :)</b></p>
+DTEND:20261217T220000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20261217T180000Z
+SUMMARY:bi.yourself Gruppentreffen
+UID:0277b695-6913-47b4-9474-e1a5d01c9a2c@0277.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Infos folgen :)</p>
+DTEND:20270128T220000Z
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270128T180000Z
+SUMMARY:bi.yourself Gruppentreffen
+UID:2711c4b5-2a18-4049-8a44-69b4ffa833bb@2711.org
+END:VEVENT
+END:VCALENDAR

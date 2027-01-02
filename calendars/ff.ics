@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:<p></p><p>Am Samstag wollen wir eine kleine Weihnachtsfeier mit gemeinsamem Wichteln veranstalten. Dafür gibt es Lebkuchen\, Spekulatius und Kinderpunsch damit es richtig gemütlich wird. Zum Wichteln darfst du gerne ein kleines Geschenk (maximal 5€) mitbringen. Das darf gerne selbstgemacht sein. Danach werden wir gemeinsam kochen und abendessen bevor wir den Abend gemütlich ausklingen lassen. Wenn du willst darfst du auch dein schönstes Weihnachtsoutfit oder die beim Kleidertausch ertauschte Wichtelmütze anziehen.</p><p>Wenn du noch nicht in Weihnachtsstimmung bist oder nicht Weihnachten feierst darfst du selbstverständlich trotzdem gerne zum frients Treffen kommen.</p><p></p><p>Die frients sind eine Freizeitgruppe für Menschen zwischen 14 und 27 Jahren\, die binär oder nichtbinär trans* sind oder ihre Geschlechtsidentität in Frage stellen. Sie schaffen einen Raum\, in dem sich junge trans* Personen entspannt treffen und miteinander Zeit verbringen konnen. Die frients sind keine Selbsthilfegruppe. Wenn du auf der Suche nach einem für dich passenden Angebot Hilfe benötigst\, wende dich gerne an unsere Beratung (Kontakt via Website).</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20261212T130000Z
+SUMMARY:frients Treffen im Dezember: Wichteln
+UID:7eddd72e-1488-40be-b3e5-d76708c54802@7edd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Im Januar gehen die frients zum Eislaufen!</p><p>Wenn du dich unverbindlich unter folgendem Link anmeldest\, können wir deinen Eintritt vollständig übernehmen. (https://events.diversity-muenchen.de/frients/jan27/)</p><p>Bitte beachte\, dass wenn Du dich nicht vorher anmeldest\, nicht garantiert ist\, dass Dein Eintritt übernommen werden kann.</p><p>Falls Du dort Schlittschuhe leihen möchtest\, musst Du diese selbst bezahlen (6 Euro bar) und benötigst einen Pfand. (z.B. Lichtbildausweis oder Führerschein)</p><p>Wenn die Zahlung dieses Beitrags Dich daran hindert an unserer Aktion teilzunehmen\, melde Dich bitte bei uns! In diesem Fall kann z.B. diversity Teile des Betrags oder den ganzen Betrag übernehmen. Am besten erreichst Du und hierfür über unser Kontaktformular. Natürlich gehen wir damit vertraulich um.</p><p>Die frients treffen sich um 15:00 Uhr am Jugendzentrum und fahren dann gemeinsam zum Eis- und Funsportzentrum West (Agnes-Bernauer-Straße 241). Alternativ kannst Du auch dort um 16:00 Uhr zu ihnen stoßen.</p><p>Ab 19:30 oder bei Regen ab 15:00 Uhr sind wir wieder im Jugendzentrum und freuen uns auch da auf Dich!</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270109T140000Z
+SUMMARY:frients Treffen im Januar: Eislaufen
+UID:05b3e5e7-6889-4056-ac4c-58923f3ad7c5@05b3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Die frients treffen sich zum gemütlichen Beisammensein im Jugendzentrum am Dienstag abend. Gemeinsam eine Limo trinken\, Spiele spielen\, reden\, die Möglichkeiten sind unendlich. Ab 19:00 Uhr geht es los.</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270126T180000Z
+SUMMARY:frients Abend im Januar
+UID:f8adca3b-ef93-4721-834d-4df2a3040e49@f8ad.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Die frients treffen sich zum gemütlichen Beisammensein im Jugendzentrum am Dienstag abend. Gemeinsam eine Limo trinken\, Spiele spielen\, reden\, die Möglichkeiten sind unendlich. Ab 19:00 Uhr geht es los.</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270223T180000Z
+SUMMARY:frients Abend im Februar
+UID:5e58ec02-4db8-4654-b918-22ec68e38de5@5e58.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Die frients treffen sich zum gemütlichen Beisammensein im Jugendzentrum am Dienstag abend. Gemeinsam eine Limo trinken\, Spiele spielen\, reden\, die Möglichkeiten sind unendlich. Ab 19:00 Uhr geht es los.</p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20261222T180000Z
+SUMMARY:frients Abend im Dezember
+UID:569bc035-ae7a-4da2-9b85-cee26706b63f@569b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<p>Weitere Infos folgen... :) </p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20270213T130000Z
+SUMMARY:frients Treffen im Februar
+UID:5e1450a1-8c39-4d71-a589-c0976ba73594@5e14.org
+END:VEVENT
+END:VCALENDAR

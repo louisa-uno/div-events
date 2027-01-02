@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:<p></p><p>Im tiefsten Winter trifft sich AroSpAce zum gemütlichsten Abend des Jahres!<br/>Komm vorbei zum Girlanden Basteln und genieße Heißgetränke\, Süßgebäck und die Gesellschaft von Gleichgesinnten. Es gibt wie immer auch Raum für eigene Gespräche\, Brettspiele und vieles mehr. Die AroSpAce Orga freut sich auf Dich!<br/></p><p><i>AroSpAce ist die Gruppe für Jugendliche und junge Erwachsene von 14 bis 27 Jahre\, die sich auf dem aromantischen und/oder asexuellen Spektrum befinden (d.h. auch Demi-\, Grey- etc.). Du identifizierst dich auf einem oder beiden der Spektren oder hinterfragst deine Identität diesbezüglich\, dann bist du herzlich zu unserem Treffen eingeladen!</i></p><p><i>Unser Jugendzentrum ist leider nicht barrierefrei. Solltest du auf Barrierefreiheit angewiesen sein\, melde dich bitte vorher unter arospace[at]diversity-muenchen.de bei uns. Eventuell können wir eine kurzfristige Lösung finden.</i></p>\n\n(Error: The event had no end date)
+DURATION:PT2H57M
+LOCATION:diversity München Jugendzentrum\, Blumenstraße 11\, 80331\, München
+DTSTART:20261208T180000Z
+SUMMARY:AroSpAce: Girlanden Basteln
+UID:14351c69-bb13-47d1-9c5d-8a11d174a849@1435.org
+END:VEVENT
+END:VCALENDAR
